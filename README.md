@@ -8,13 +8,13 @@ I'm looking for **software engineering and AI engineering internships and junior
 
 ## What I'm working on
 
-- **At work:** building and testing features in C#, ASP.NET and SQL Server for [Rise](https://risedu.co), a live education platform, and [MedicLabs](https://mediclabs.net), a medical laboratory system.
-- **In AI:** Nabda, a solo project: a PyTorch transformer that detects heart problems from ECG signals and is served with FastAPI. The code isn't public yet.
+At work, I build and test features in C#, ASP.NET and SQL Server for [Rise](https://risedu.co), a live education platform, and [MedicLabs](https://mediclabs.net), a medical laboratory system.
 
 ## Projects
 
 | Project | What it is | Built with |
 | --- | --- | --- |
+| **Nabda: ECG heart problem detection** | My solo AI project: a transformer that detects heart problems from ECG signals, with an API to run it. The code isn't public yet. | Python, PyTorch, ONNX, FastAPI |
 | [Scaling techniques in machine learning](https://github.com/ibrahimgamal765lt/scaling-techniques-ml) | Course research paper with code. I compared 13 ways of scaling data across 3 models and 4 datasets; the best choice raised SVM accuracy from 49.9% to 76.4% on the largest one. | Python, scikit-learn, XGBoost, pandas |
 | [Club management database](https://github.com/ibrahimgamal765lt/club-management-database) | A relational database of 15 tables with an ER diagram, sample data and 15 queries. | SQL, MySQL |
 | [Task scheduler](https://github.com/ibrahimgamal765lt/Task-Scheduler) | A command-line scheduler that always runs the most important task first. | C++, STL |
