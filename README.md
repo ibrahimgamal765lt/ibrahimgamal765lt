@@ -4,7 +4,7 @@ I'm a third-year Computer Science student in the Artificial Intelligence departm
 
 I'm looking for **software engineering and AI engineering internships and junior roles in Egypt**.
 
-[LinkedIn](https://www.linkedin.com/in/ibrahim-gamal-elgebaly-a0609136b) · [Email](mailto:ibrahim.gamal.elgebaly06@gmail.com)
+[Website](https://ibrahimgamal765lt.github.io/) · [LinkedIn](https://www.linkedin.com/in/ibrahim-gamal-elgebaly-a0609136b) · [Email](mailto:ibrahim.gamal.elgebaly06@gmail.com)
 
 ## What I'm working on
 
@@ -14,7 +14,7 @@ At work, I build and test features in C#, ASP.NET and SQL Server for [Rise](http
 
 | Project | What it is | Built with |
 | --- | --- | --- |
-| [**Nabda: ECG heart problem detection**](https://github.com/ibrahimgamal765lt/Nabda-ECG) | A transformer that checks an ECG for 13 heart findings, from 12 leads or just one. It reached 0.923 mean AUROC on 1,904 unseen patients and was tested on 43,655 ECGs from a second hospital. Comes with an API and a browser demo. | Python, PyTorch, ONNX, FastAPI, JavaScript |
+| [**Nabda: ECG heart problem detection**](https://github.com/ibrahimgamal765lt/Nabda-ECG) | A transformer that checks an ECG for 13 heart findings, from 12 leads or just one. It reached 0.923 mean AUROC on 1,904 unseen patients and was tested on 43,655 ECGs from a second hospital. Comes with an API and a [demo you can try in your browser](https://ibrahimgamal765lt.github.io/nabda/). | Python, PyTorch, ONNX, FastAPI, JavaScript |
 | [Scaling techniques in machine learning](https://github.com/ibrahimgamal765lt/scaling-techniques-ml) | Course research paper with code. I compared 13 ways of scaling data across 3 models and 4 datasets; the best choice raised SVM accuracy from 49.9% to 76.4% on the largest one. | Python, scikit-learn, XGBoost, pandas |
 | [Club management database](https://github.com/ibrahimgamal765lt/club-management-database) | A relational database of 15 tables with an ER diagram, sample data and 15 queries. | SQL, MySQL |
 | [Task scheduler](https://github.com/ibrahimgamal765lt/Task-Scheduler) | A command-line scheduler that always runs the most important task first. | C++, STL |
