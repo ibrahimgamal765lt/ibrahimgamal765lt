@@ -14,7 +14,7 @@ At work, I build and test features in C#, ASP.NET and SQL Server for [Rise](http
 
 | Project | What it is | Built with |
 | --- | --- | --- |
-| **Nabda: ECG heart problem detection** | My solo AI project: a transformer that detects heart problems from ECG signals, with an API to run it. The code isn't public yet. | Python, PyTorch, ONNX, FastAPI |
+| [**Nabda: ECG heart problem detection**](https://github.com/ibrahimgamal765lt/Nabda-ECG) | A transformer that checks an ECG for 13 heart findings, from 12 leads or just one. It reached 0.923 mean AUROC on 1,904 unseen patients and was tested on 43,655 ECGs from a second hospital. Comes with an API and a browser demo. | Python, PyTorch, ONNX, FastAPI, JavaScript |
 | [Scaling techniques in machine learning](https://github.com/ibrahimgamal765lt/scaling-techniques-ml) | Course research paper with code. I compared 13 ways of scaling data across 3 models and 4 datasets; the best choice raised SVM accuracy from 49.9% to 76.4% on the largest one. | Python, scikit-learn, XGBoost, pandas |
 | [Club management database](https://github.com/ibrahimgamal765lt/club-management-database) | A relational database of 15 tables with an ER diagram, sample data and 15 queries. | SQL, MySQL |
 | [Task scheduler](https://github.com/ibrahimgamal765lt/Task-Scheduler) | A command-line scheduler that always runs the most important task first. | C++, STL |
